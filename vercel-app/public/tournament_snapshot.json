@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-22T16:32:24.611325+00:00",
-  "as_of": "2026-12-22",
+  "generated_at_utc": "2026-12-23T16:18:28.343854+00:00",
+  "as_of": "2026-12-23",
   "n_simulations": 50000,
   "model": "elo_live_v3",
   "matches_played": 72,
